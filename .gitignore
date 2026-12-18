@@ -7,10 +7,10 @@
 
 # Dependencies & build outputs
 node_modules/
-dist/
-build/
+/dist/
+/build/
 .next/
-out/
+/out/
 __pycache__/
 *.pyc
 .venv/
